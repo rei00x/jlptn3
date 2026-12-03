@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>JLPT N3 한자 눈스캔 마스터 (527자 + 테스트)</title>
+  <title>JLPT N3 한자 눈스캔 마스터 (550자 + 테스트)</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Noto Sans JP (한자 가독성) & Noto Sans KR -->
@@ -92,7 +92,7 @@
           <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl btn-pink font-jp font-black text-lg shadow-sm shrink-0">漢</span>
           <div>
             <h1 class="text-sm sm:text-lg font-bold tracking-tight leading-tight">JLPT N3 한자 눈스캔 마스터</h1>
-            <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400">필수 527자 · 음독·훈독·뜻·부수·테스트</p>
+            <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400">필수 550자 · 음독·훈독·뜻·부수·테스트</p>
           </div>
         </div>
 
@@ -103,7 +103,7 @@
             <span class="text-slate-300 dark:text-slate-600">|</span>
             <span class="text-pink-500 dark:text-pastel-pink font-bold">헷갈림 <span id="reviewCount">0</span></span>
             <span class="text-slate-300 dark:text-slate-600">|</span>
-            <span class="text-slate-500 dark:text-slate-400">전체 527</span>
+            <span class="text-slate-500 dark:text-slate-400">전체 550</span>
           </div>
 
           <!-- 모드 전환: 눈스캔 그리드 vs 집중 플래시카드 -->
@@ -125,13 +125,14 @@
 
       <!-- 2단: 세트 탭 & 테스트 모드 & 기본 부수 사전 탭 -->
       <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1">
-        <button data-tab="all" onclick="selectTab('all')" class="tab-btn shrink-0 min-h-[40px] px-3.5 py-2 rounded-xl text-xs font-bold btn-pink shadow-sm">전체 (527)</button>
+        <button data-tab="all" onclick="selectTab('all')" class="tab-btn shrink-0 min-h-[40px] px-3.5 py-2 rounded-xl text-xs font-bold btn-pink shadow-sm">전체 (550)</button>
         <button data-tab="1" onclick="selectTab('1')" class="tab-btn shrink-0 min-h-[40px] px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 dark:bg-night-800 text-slate-700 dark:text-slate-300">1세트 (59)</button>
         <button data-tab="2" onclick="selectTab('2')" class="tab-btn shrink-0 min-h-[40px] px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 dark:bg-night-800 text-slate-700 dark:text-slate-300">2세트 (60)</button>
         <button data-tab="3" onclick="selectTab('3')" class="tab-btn shrink-0 min-h-[40px] px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 dark:bg-night-800 text-slate-700 dark:text-slate-300">3세트 (60)</button>
         <button data-tab="4" onclick="selectTab('4')" class="tab-btn shrink-0 min-h-[40px] px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 dark:bg-night-800 text-slate-700 dark:text-slate-300">4세트 (60)</button>
         <button data-tab="5" onclick="selectTab('5')" class="tab-btn shrink-0 min-h-[40px] px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 dark:bg-night-800 text-slate-700 dark:text-slate-300">5세트 (60)</button>
         <button data-tab="6" onclick="selectTab('6')" class="tab-btn shrink-0 min-h-[40px] px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 dark:bg-night-800 text-slate-700 dark:text-slate-300">6세트 (228)</button>
+        <button data-tab="7" onclick="selectTab('7')" class="tab-btn shrink-0 min-h-[40px] px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 dark:bg-night-800 text-slate-700 dark:text-slate-300">7세트 (23)</button>
         <button data-tab="quiz" onclick="selectTab('quiz')" class="tab-btn shrink-0 min-h-[40px] px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 dark:bg-night-800 text-slate-700 dark:text-slate-300 border border-pastel-pink/40">📝 테스트 모드</button>
         <button data-tab="review" onclick="selectTab('review')" class="tab-btn shrink-0 min-h-[40px] px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 dark:bg-night-800 text-slate-700 dark:text-slate-300">⭐ 헷갈림 (<span id="tabReviewCount">0</span>)</button>
         <button data-tab="mastered" onclick="selectTab('mastered')" class="tab-btn shrink-0 min-h-[40px] px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 dark:bg-night-800 text-slate-700 dark:text-slate-300">✅ 외움 (<span id="tabMasteredCount">0</span>)</button>
@@ -168,7 +169,7 @@
       </div>
     </div>
     <div class="flex flex-wrap items-center justify-between gap-2 px-1 mt-2 text-xs text-slate-500 dark:text-slate-400">
-      <span id="statusSummary">총 527자 표시 중 · 카드를 터치하면 가린 뜻/발음이 바로 보입니다.</span>
+      <span id="statusSummary">총 550자 표시 중 · 카드를 터치하면 가린 뜻/발음이 바로 보입니다.</span>
       <button onclick="resetProgressConfirm()" class="min-h-[32px] underline hover:text-rose-400 transition">암기 체크 초기화</button>
     </div>
   </section>
@@ -202,7 +203,7 @@
 
   <script>
     // =========================================================================
-    // 1. JLPT N3 필수 한자 데이터 (1~5세트 299자 + 6세트 228자)
+    // 1. JLPT N3 필수 한자 데이터 (1~5세트 299자 + 6세트 228자 + 7세트 23자)
     // =========================================================================
     const KANJI_DATA = [
       // 【1세트: 59자】
@@ -755,7 +756,31 @@
       { id: 524, set: 6, group: '사회·경제·생활·동작 마무리 계열', k: '鼻', m: '코', on: 'び', kun: 'はな', rad: '—' },
       { id: 525, set: 6, group: '사회·경제·생활·동작 마무리 계열', k: '歯', m: '이·치아', on: 'し', kun: 'は', rad: '—' },
       { id: 526, set: 6, group: '사회·경제·생활·동작 마무리 계열', k: '舌', m: '혀', on: 'ぜつ', kun: 'した', rad: '—' },
-      { id: 527, set: 6, group: '사회·경제·생활·동작 마무리 계열', k: '肩', m: '어깨', on: 'けん', kun: 'かた', rad: '—' }
+      { id: 527, set: 6, group: '사회·경제·생활·동작 마무리 계열', k: '肩', m: '어깨', on: 'けん', kun: 'かた', rad: '—' },
+      // 【7세트: 기본 한자】
+      { id: 528, set: 7, group: '기본 한자 (독해·회화)', k: '私', m: '나·사적인', on: 'し', kun: 'わたし · わたくし', rad: '—' },
+      { id: 529, set: 7, group: '기본 한자 (독해·회화)', k: '僕', m: '나(남성 자칭)', on: 'ぼく', kun: '—', rad: '—' },
+      { id: 530, set: 7, group: '기본 한자 (독해·회화)', k: '君', m: '그대·너·~군', on: 'くん', kun: 'きみ', rad: '—' },
+      { id: 531, set: 7, group: '기본 한자 (독해·회화)', k: '彼', m: '그·저', on: 'ひ', kun: 'かれ', rad: '—' },
+      { id: 532, set: 7, group: '기본 한자 (독해·회화)', k: '誰', m: '누구', on: 'すい', kun: 'だれ', rad: '—' },
+      { id: 533, set: 7, group: '기본 한자 (독해·회화)', k: '幾', m: '몇·얼마나', on: 'き', kun: 'いく · いくつ', rad: '—' },
+      { id: 534, set: 7, group: '기본 한자 (독해·회화)', k: '皆', m: '모두·다', on: 'かい', kun: 'みな · みんな', rad: '—' },
+      { id: 535, set: 7, group: '기본 한자 (독해·회화)', k: '人', m: '사람', on: 'じん · にん', kun: 'ひと', rad: '—' },
+      { id: 536, set: 7, group: '기본 한자 (독해·회화)', k: '男', m: '남자', on: 'だん · なん', kun: 'おとこ', rad: '—' },
+      { id: 537, set: 7, group: '기본 한자 (독해·회화)', k: '女', m: '여자', on: 'じょ · にょ', kun: 'おんな · め', rad: '—' },
+      { id: 538, set: 7, group: '기본 한자 (독해·회화)', k: '子', m: '아이·자식', on: 'し · す', kun: 'こ', rad: '—' },
+      { id: 539, set: 7, group: '기본 한자 (독해·회화)', k: '父', m: '아버지', on: 'ふ', kun: 'ちち', rad: '—' },
+      { id: 540, set: 7, group: '기본 한자 (독해·회화)', k: '母', m: '어머니', on: 'ぼ', kun: 'はは', rad: '—' },
+      { id: 541, set: 7, group: '기본 한자 (독해·회화)', k: '兄', m: '형·오빠', on: 'けい · きょう', kun: 'あに', rad: '—' },
+      { id: 542, set: 7, group: '기본 한자 (독해·회화)', k: '姉', m: '누나·언니', on: 'し', kun: 'あね', rad: '—' },
+      { id: 543, set: 7, group: '기본 한자 (독해·회화)', k: '弟', m: '남동생', on: 'てい · だい', kun: 'おとうと', rad: '—' },
+      { id: 544, set: 7, group: '기본 한자 (독해·회화)', k: '妹', m: '여동생', on: 'まい', kun: 'いもうと', rad: '—' },
+      { id: 545, set: 7, group: '기본 한자 (독해·회화)', k: '夫', m: '남편·사내', on: 'ふ · ぶ', kun: 'おっと', rad: '—' },
+      { id: 546, set: 7, group: '기본 한자 (독해·회화)', k: '妻', m: '아내', on: 'さい', kun: 'つま', rad: '—' },
+      { id: 547, set: 7, group: '기본 한자 (독해·회화)', k: '国', m: '나라', on: 'こく', kun: 'くに', rad: '—' },
+      { id: 548, set: 7, group: '기본 한자 (독해·회화)', k: '村', m: '마을', on: 'そん', kun: 'むら', rad: '—' },
+      { id: 549, set: 7, group: '기본 한자 (독해·회화)', k: '山', m: '산', on: 'さん', kun: 'やま', rad: '—' },
+      { id: 550, set: 7, group: '기본 한자 (독해·회화)', k: '川', m: '강', on: 'せん', kun: 'かわ', rad: '—' }
     ];
 
     // =========================================================================
@@ -859,7 +884,7 @@
         list = list.filter(item => state.progress[item.id] === 'review');
       } else if (state.activeTab === 'mastered') {
         list = list.filter(item => state.progress[item.id] === 'mastered');
-      } else if (['1', '2', '3', '4', '5', '6'].includes(state.activeTab)) {
+      } else if (['1', '2', '3', '4', '5', '6', '7'].includes(state.activeTab)) {
         const setNum = Number(state.activeTab);
         list = list.filter(item => item.set === setNum);
       }
@@ -1267,7 +1292,7 @@
         pool = pool.filter(item => state.progress[item.id] === 'review');
       } else if (state.quiz.scope === 'mastered') {
         pool = pool.filter(item => state.progress[item.id] === 'mastered');
-      } else if (['1', '2', '3', '4', '5', '6'].includes(state.quiz.scope)) {
+      } else if (['1', '2', '3', '4', '5', '6', '7'].includes(state.quiz.scope)) {
         pool = pool.filter(item => item.set === Number(state.quiz.scope));
       }
 
@@ -1399,13 +1424,14 @@
       // 1) 테스트 설정 화면
       if (q.status === 'setup') {
         const scopes = [
-          { id: 'all', label: '전체 527자' },
+          { id: 'all', label: '전체 550자' },
           { id: '1', label: '1세트 (59)' },
           { id: '2', label: '2세트 (60)' },
           { id: '3', label: '3세트 (60)' },
           { id: '4', label: '4세트 (60)' },
           { id: '5', label: '5세트 (60)' },
           { id: '6', label: '6세트 (228)' },
+          { id: '7', label: '7세트 (23)' },
           { id: 'review', label: '⭐ 헷갈리는 한자' },
           { id: 'mastered', label: '✅ 외움한 한자' }
         ];
